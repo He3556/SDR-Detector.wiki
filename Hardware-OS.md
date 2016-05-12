@@ -1,0 +1,32 @@
+## Basic Systems for deployment and development. 
+
+**1. Install on Harddisk**
+GNURadio (usually 3.7.1 on Ubuntu 14.04. - but this one is to old for our software (GR-GSM/Airprobe.grc)) The best way to install is Pybombs: https://github.com/ptrkrysik/gr-gsm/wiki/Installation
+
+Sample modifications to .bashrc after pybombs installations. (global bash > folder /etc/bash.bashrc)
+
+export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/dist-packages:/home/pili/opt/lib/python2.7/dist-packages export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib:/home/pili/opt/bin:/home/pili/opt/include:/home/pili/opt/lib export GRC_BLOCKS_PATH=$GRC_BLOCKS_PATH:/home/pili/opt/share/gnuradio/grc/blocks export PATH=$PATH:/home/pili/opt/bin
+
+**2. Use a Virtual Machine Ubuntu incl. GNURadio (for VMWare player)**
+https://csepmp590.davinci.cs.washington.edu/
+
+**3. Use a Live System (Boot-Stick) Live DVD (Ubuntu, GNURadio)**
+http://gnuradio.org/redmine/projects/gnuradio/wiki/GNURadioLiveDVD
+
+
+***
+
+***If you are using a Intel PC-Compute Sticks (BOXSTCK1A32WFC)***
+Tutorial how to install Ubuntu 14.04 on the Win8 2GB Stick http://liliputing.com/2015/07/install-ubuntu-14-04-lts-on-the-2gb-intel-compute-stick.html Here you can download the Ubuntu14.04 ISO for the Intel Pc-Stick (incl. driver for bluetooth and wifi) https://plus.google.com/+IanMORRISON/posts/igAkD5j3MAq (from Ian "linuxium" Morrison - https://plus.google.com/+IanMORRISON/posts)
+* Technical Specs: http://ark.intel.com/products/86612/Intel-Compute-Stick-STCK1A32WFC 
+* Recovery: http://download.intel.com/support/motherboards/desktop/sb/recoveryupdateinstructions1.pdf 
+Flash rom to version:0031 (Fixed issue where remote operation when the Compute Stick is not attached to a monitor does not work with the Ubuntu SKU.) This one i still need to do https://downloadcenter.intel.com/download/25506/BIOS-Update-FCBYT10H-86A-
+***other info:*** Technical Specs: http://ark.intel.com/products/86612/Intel-Compute-Stick-STCK1A32WFC Recovery: http://download.intel.com/support/motherboards/desktop/sb/recoveryupdateinstructions1.pdf
+
+***
+
+
+
+Ubuntu Configuration
+Activate "Desktop Sharing". Install VNC Client for your WIN or MAC machine. IMPORTANT: You have to run a command on the Ubuntu Computer, so the connection can be established. Run in the Ubuntu konsole: '$ gsettings set org.gnome.Vino require-encryption false'
+***
