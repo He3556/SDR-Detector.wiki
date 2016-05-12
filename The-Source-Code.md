@@ -12,6 +12,8 @@ aldeed:simple-schema – schemas on collections
 matb33:collection-hooks – lifecycle hooks
 html - send data on http:// 
 
+***
+
 **Server**
 This part does the readings. The scanners can be arranged into “games”, where they get executed, one after the other. Games are looped automatically.
 
