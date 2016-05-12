@@ -1,5 +1,5 @@
 Before you start to install all the components and libraries, make sure all pre-conditions are fulfilled. 
-https://github.com/He3556/desec/wiki/Hardware-OS
+https://github.com/He3556/SDR-Detector/wiki/Hardware-OS
 
 ***
 Installation
@@ -128,10 +128,9 @@ $ sudo make install
 
 ```
 git clone git@github.com:He3556/SDR-Detector.git
-git clone git@github.com:He3556/desec.git
 ```
 
-**Unless otherwise noted, all commands should be run from the same directory as this readme, `/desec`.**
+**Unless otherwise noted, all commands should be run from the same directory as this readme, `/SDR-Detector`.**
 
 ### Create airprobe script
 
