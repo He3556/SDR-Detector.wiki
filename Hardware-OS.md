@@ -5,7 +5,7 @@ GNURadio (usually 3.7.1 on Ubuntu 14.04. - but this one is to old for our softwa
 
 Sample modifications to .bashrc after pybombs installations. (global bash > folder /etc/bash.bashrc)
 
-export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/dist-packages:/home/pili/opt/lib/python2.7/dist-packages export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib:/home/pili/opt/bin:/home/pili/opt/include:/home/pili/opt/lib export GRC_BLOCKS_PATH=$GRC_BLOCKS_PATH:/home/pili/opt/share/gnuradio/grc/blocks export PATH=$PATH:/home/pili/opt/bin
+export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/dist-packages:/home/user/opt/lib/python2.7/dist-packages export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib:/home/user/opt/bin:/home/user/opt/include:/home/user/opt/lib export GRC_BLOCKS_PATH=$GRC_BLOCKS_PATH:/home/user/opt/share/gnuradio/grc/blocks export PATH=$PATH:/home/user/opt/bin
 
 **2. Use a Virtual Machine Ubuntu incl. GNURadio (for VMWare player)**
 https://csepmp590.davinci.cs.washington.edu/
