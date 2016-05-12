@@ -12,7 +12,7 @@ aldeed:simple-schema – schemas on collections
 matb33:collection-hooks – lifecycle hooks
 html - send data on http:// 
 
-***
+![Frontend GSM Detetctor](http://smartphone-attack-vector.de/wp-content/uploads/2016/05/menue.jpg)***
 
 **Server**
 This part does the readings. The scanners can be arranged into “games”, where they get executed, one after the other. Games are looped automatically.
