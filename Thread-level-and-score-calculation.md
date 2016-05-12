@@ -15,3 +15,5 @@ NO. | description | score
 **Details 2.1:** The “Changing LAC” is a common method to obtain the IMSIs from the surrounding actors. When a phone enters another LAC (Local Area Code) a procedure called “Location Update Request” is triggered. This informs the network of the actual LAC (if a incoming call or SMS occurs to a later time). Usually the TMSI (a temporary IMSI) is send to the network for data protection reasons. But there is a fall-back mechanism that let the mobile send its IMSI. 
 This function is used by a fake BTS to catch IMSIs and to identify SIM cards (users) in this area. 
 **Details 2.3:** A fake BTS does not need to use an existing CID or LAC – only the MNC and MCC must fit to a certain provider (for example, provider of the target person). If an amateur is using a fake BTS or the device is wrong configured, this can be detected easily.
+
+Paging needs some improvements 
