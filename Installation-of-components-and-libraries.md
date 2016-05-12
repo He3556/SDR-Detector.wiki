@@ -193,6 +193,22 @@ By default, Meteor runs the webserver on `http://localhost:3000`
 
 The app currently scans all frequencies in list that are checked. You can add new frequencies but may not remove existing ones.
 
+Other Tools and Libraries
+=====
+
+Calculation of signal strength (power) with kalibrate-rtl (p1-kal)
+https://github.com/steve-m/kalibrate-rtl/blob/master/src/c0_detect.cc#L111
+
+PPM correction
+https://github.com/steve-m/kalibrate-rtl/blob/master/src/kal.cc
+
+
+**Country Codes Table:**
+
+source: [github.com/musalbas/mcc-mnc-table](https://github.com/musalbas/mcc-mnc-table)
+real source: [mcc-mnc.com](http://mcc-mnc.com/)
+
+
 Troubleshooting
 ==============
 ### RTLSDR-Scanner
