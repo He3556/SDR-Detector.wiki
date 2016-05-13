@@ -1,7 +1,6 @@
 Detetctor - Frontend (v1.0)
 ![Frontend GSM Detetctor](http://smartphone-attack-vector.de/wp-content/uploads/2016/05/sdr-detector_01-2016.jpg)
 
-
 1.	Button “Start Scanning Loop”: A loop consists of 3 single scans. It is possible to create different loops for certain tasks. When you click on the arrow you will see the alternative loops that can be started. 
 
 2.	Button “Single Scans”:
@@ -18,7 +17,7 @@ If suspicious data is captured it will be scored by the system.
 
 ***
 
-### There are 2 files for configuration of the system.
+### There are 2 files for the configuration.
 
 1. The settings.json points to folders and files of installed software (python2, airprobe, rtl sdr-scanner… )
 
