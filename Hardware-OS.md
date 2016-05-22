@@ -3,7 +3,7 @@
 **1. Install on Harddisk**
 GNURadio 3.7.2 or newer 
 Installation with Pybombs seems to be the best solution (also for PC-Compute Sticks). 
-Also the gr-gsm software and libraries have to be installed
+The gr-gsm software and libraries have to be installed,too. 
 more information: https://github.com/ptrkrysik/gr-gsm/wiki/Installation
 
 Sample modifications to .bashrc after pybombs installations. (global bash > folder /etc/bash.bashrc)
