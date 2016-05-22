@@ -10,8 +10,12 @@ Sample modifications to .bashrc after pybombs installations. (global bash > fold
 
 export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python2.7/dist-packages:/home/user/opt/lib/python2.7/dist-packages export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib:/home/user/opt/bin:/home/user/opt/include:/home/user/opt/lib export GRC_BLOCKS_PATH=$GRC_BLOCKS_PATH:/home/user/opt/share/gnuradio/grc/blocks export PATH=$PATH:/home/user/opt/bin
 
+next: https://github.com/He3556/SDR-Detector/wiki/Installation-of-components-and-libraries
+
+
 **2. Use a Virtual Machine Ubuntu incl. GNURadio (for VMWare player)**
 https://csepmp590.davinci.cs.washington.edu/
+
 
 **3. Use a Live System (Boot-Stick) (Ubuntu, GNURadio)**
 http://gnuradio.org/redmine/projects/gnuradio/wiki/GNURadioLiveDVD
