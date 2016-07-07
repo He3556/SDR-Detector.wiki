@@ -16,4 +16,6 @@ NO. | description | score
 This function is used by a fake BTS to catch IMSIs and to identify SIM cards (users) in this area. 
 **Details 2.3:** A fake BTS does not need to use an existing CID or LAC – only the MNC and MCC must fit to a certain provider (for example, provider of the target person). If an amateur is using a fake BTS or the device is wrong configured, this can be detected easily.
 
+**Details 3.1:** If one IMSI is being paged to many times. The counter shows the maximal page events per IMSI. This value is configured in the backend of the cell network and varies to other providers.
+
 [Paging Detection needs enhancement](https://github.com/He3556/SDR-Detector/issues/1)
