@@ -7,7 +7,7 @@ NO. | description | score
 2.1 | LAC changed  | +25
 2.2 | LAC changed 2 times (each time)  | +25
 2.3 | Changed CID, MNC or MCC (same/used ARFCN) | +25
-
+3.1 | Paging Counter, (tracking a IMSI)  | +25
 
 **Details 1.1:** The fake BTS had to raise its signal strength, so the mobiles would try to connect to the fake station. Signal Strength can differ over a (longer) period of time. Important to notice are quick changes. 
 **Details 1.2:** A fake BTS could send on the same Channel (ARFCN of the original BTS) with a higher Signal Strength or it can use a free ARFCN and send with a common signal level. 
