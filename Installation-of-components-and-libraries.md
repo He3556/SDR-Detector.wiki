@@ -81,7 +81,7 @@ $ cd ..\..
 
 ## 3. Install different USB SDR Hardware
 There are 2 possible libraries for the RTL-SDR and process 1 (scanning for base stations). 
-a. EarToEarOak/RTLSDR-Scanner 
+a. EarToEarOak/RTLSDR-Scanner (https://eartoearoak.com/software/rtlsdr-scanner)
 b. steve-m/kalibrate-rtl
 You need at least one proper working installation. Than the Detector is able to do the first process, of scanning the frequency bands for base stations (BTS). 
 c. If you are using a HACK-RF you can install Kalibrate-HackRF, see 3.1c
@@ -91,8 +91,10 @@ c. If you are using a HACK-RF you can install Kalibrate-HackRF, see 3.1c
 (for process 1 rtl-sdr, scanning the frequency bands for base stations)
 EarToEarOak/RTLSDR-Scanner
 ```
-$ git clone git://github.com/EarToEarOak/RTLSDR-Scanner.git
+$ sudo apt-get install python python-wxgtk2.8 rtl-sdr
+$ sudo pip install -U rtlsdr_scanner
 ```
+
 Test it with: 
 ```
 $ python -m rtlsdr_scanner
