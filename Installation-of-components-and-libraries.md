@@ -7,7 +7,7 @@ Installation
 
 Tested on Ubuntu 14.04 and KaliLinux 2.0
 ------
-### 1. Installation before running the Detetor
+## 1. Installation before running the Detector
 
 ### 1.1. Install nodejs and npm
 
@@ -29,7 +29,9 @@ Credit: https://www.meteor.com/install
 
 
 
-### 2. Installation of all libraries and tools, that are necessary to gather information from the hardware usb-device. 
+
+
+## 2. Installation of all libraries and tools, necessary to gather information from the hardware usb-device. 
 
 ### Preperation: Installation of Hardware USB-TV Dongle (RTL-SDR) 
 
@@ -77,7 +79,7 @@ $ cd ..\..
 ```
 
 
-### 3. Install different USB SDR Hardware
+## 3. Install different USB SDR Hardware
 There are 2 possible libraries for the RTL-SDR and process 1 (scanning for base stations). 
 a. EarToEarOak/RTLSDR-Scanner 
 b. steve-m/kalibrate-rtl
@@ -122,7 +124,7 @@ cp /usr/local/src/rtl-sdr/rtl-sdr.rules /etc/udev/rules.d/
 Add permission of a device that is missing in the rtl-sdr.rules:
 sudo gedit /etc/udev/rules.d/rtl-sdr.rules 
 
-# best RTL-SDR RTL2838 vid/pid (NooElec, for example)
+RTL-SDR RTL2838 vid/pid (NooElec, for example)
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", MODE:="0666"
 
 
@@ -149,7 +151,10 @@ $ make
 $ sudo make install
 ```
 
-### Download source code
+-------------------------------------------------
+
+
+### 4. Download the source code of Detector 
 
 ```
 git clone git@github.com:He3556/SDR-Detector.git
@@ -157,7 +162,8 @@ git clone git@github.com:He3556/SDR-Detector.git
 
 **Unless otherwise noted, all commands should be run from the same directory as this readme, `/SDR-Detector`.**
 
-### Create airprobe script
+
+### 4.1. Create airprobe script
 
 Use GNU Radio Companion to generate a airprobe file. This only needs to be done once.
 
@@ -169,7 +175,8 @@ Modify the blocks so that detection is guaranteed do happen. For example, in the
 
 Then press run. This will generate an airprobe_rtlsdr.py file customized to your machine. This file is currently in `.gitignore` since it is machine specific.
 
-### Settings
+
+### 4.2. Modify settings and folders
 
 ```
 cd desec
@@ -246,4 +253,4 @@ Run from project root
     meteor test-packages
  
 
-One tip for Wine: If you happen to have a crashed window of a Windows EXE that blocks everything else, run the command "wineserver -k" to kill the Windows emulation process and with it all Windows apps.
+Tip for Wine: If you happen to have a crashed window of a Windows EXE that blocks everything else, run the command "wineserver -k" to kill the Windows emulation process and with it all Windows apps.
