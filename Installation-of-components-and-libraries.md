@@ -5,10 +5,11 @@ https://github.com/He3556/SDR-Detector/wiki/Hardware-OS
 Installation
 ============
 
-Ubuntu
+Tested on Ubuntu 14.04 and KaliLinux 2.0
 ------
+### 1. Installation before running the Detetor
 
-### Install nodejs and npm
+### 1.1. Install nodejs and npm
 
 ```
 curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
@@ -19,24 +20,23 @@ You can confirm that installation worked if `npm -v` returns a valid version num
 
 Once you have confirmed nodejs and npm are installed, install Meteor.
 
+### 1.2. Install Meteor JS
 ```
 curl https://install.meteor.com/ | sh
 ```
-
 Credit: https://www.meteor.com/install
 
 
 
-### Install other libraries and tools
-(GR-GSM must be installed)
 
-Install RTL-SDR-Scanner (for process 1 rtl-sdr)
-EarToEarOak/RTLSDR-Scanner
-```
+### 2. Installation of all libraries and tools, that are necessary to gather information from the hardware usb-device. 
+
+### Preperation: Installation of Hardware USB-TV Dongle (RTL-SDR) 
+
  Some Linux Kernels already have a DVB driver.
  Check if driver is loaded already:
 $ lsmod DVB*
- if true = we need to delete
+ if true = we need to delete:
 $ sudo rmmod dvb_usb_rtl28xxu
 
  don't load this driver in the future:
@@ -45,7 +45,8 @@ $ echo blacklist dvb_usb_rtl28xxu > /etc/modprobe.d/rtlsdr.conf
 $ exit
 (or sudo gedit /etc/modprobe.d/blacklist.conf)
 
- Installation of libraries:
+
+ ### 2.1. Installation of libraries:
 $ sudo apt-get install python python-wxgtk2.8 python-matplotlib python-numpy python-imaging
 $ sudo apt-get install python-serial
 
@@ -53,37 +54,62 @@ $ sudo apt-get install python-serial
 $ sudo apt-get install libusb-1.0.0-dev
 $ sudo apt-get install git cmake
 
- libriray for rtlsdr (compile)
+ library for rtlsdr (compile)
+```
 $ mkdir build
 $ cd build
 $ git clone git://git.osmocom.org/rtl-sdr.git
 $ cd rtl-sdr
 $ mkdir build
 $ cd build
- -D Option, damit USB Treiber beim Einstecken des DVB-T Sticks automatisch geladen wird.
 $ cmake ../ -DINSTALL_UDEV_RULES=ON
 $ make
 $ sudo make install
 cd ../..
+```
 
  Install Python pyrtlsdr library:
+```
 $ git clone git://github.com/roger-/pyrtlsdr.git
 $ cd pyrtlsdr
 $ sudo python setup.py install
 $ cd ..\..
+```
 
- Programm RTLSDR-scanner download
+
+### 3. Install different USB SDR Hardware
+There are 2 possible libraries for the RTL-SDR and process 1 (scanning for base stations). 
+a. EarToEarOak/RTLSDR-Scanner 
+b. steve-m/kalibrate-rtl
+You need at least one proper working installation. Than the Detector is able to do the first process, of scanning the frequency bands for base stations (BTS). 
+c. If you are using a HACK-RF you can install Kalibrate-HackRF, see 3.1c
+
+
+### 3.1a RTL-SDR-Scanner (EarToEarOak)
+(for process 1 rtl-sdr, scanning the frequency bands for base stations)
+EarToEarOak/RTLSDR-Scanner
+```
 $ git clone git://github.com/EarToEarOak/RTLSDR-Scanner.git
+```
+Test it with: 
+```
+$ python -m rtlsdr_scanner
+```
 
- start the programm 
+Start the programm 
+```
 $ cd RTLSDR-Scanner/src
 $ ./rtlsdr_scan.py
+```
 ( GUI Start has to save a RTLSDR-Scanner.desktop - worked without in my case)
 Possible error messege: usb_open error -3
 Please fix the device permissions, e.g. by installing the udev rules file rtl-sdr.rules
+```
 $ lsusb
 $ rtl_test -t
 $ rtl_test -s 3.2e6
+```
+
 todo:
 source ot the rtl-sdr.rules
 /usr/local/src/rtl-sdr/rtl-sdr.rules
@@ -99,9 +125,9 @@ sudo gedit /etc/udev/rules.d/rtl-sdr.rules
 # best RTL-SDR RTL2838 vid/pid (NooElec, for example)
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="0bda", ATTRS{idProduct}=="2838", MODE:="0666"
 
-```
 
-Install Kalibrate-RTL (for process 1 kal)
+
+### 3.1b Install Kalibrate RTL-SDR (for process 1 kal with RTL-SDR)
 https://github.com/steve-m/kalibrate-rtl /
 ```
 $ git clone https://github.com/steve-m/kalibrate-rtl 
@@ -111,11 +137,10 @@ $ ./configure make
 $ sudo make install
 ```
 
-Install Kalibrate-hackrf (for process 1 kal)
+### 3.1c Install Kalibrate Hack-RF (for process 1 kal - when you want to use a Hack-RF)
 https://z4ziggy.wordpress.com/2015/05/17/sniffing-gsm-traffic-with-hackrf/
 ```
 $ sudo apt-get install hackrf libhackrf-dev libhackrf0
-
 $ git clone https://github.com/scateu/kalibrate-hackrf.git
 $ cd kalibrate-hackrf
 $ ./bootstrap
