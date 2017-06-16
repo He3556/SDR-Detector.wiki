@@ -159,7 +159,7 @@ $ sudo make install
 ### 4. Download the source code of Detector 
 
 ```
-git clone git@github.com:He3556/SDR-Detector.git
+git clone https://github.com/He3556/SDR-Detector.git
 ```
 
 **Unless otherwise noted, all commands should be run from the same directory as this readme, `/SDR-Detector`.**
